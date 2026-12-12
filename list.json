@@ -368,10 +368,10 @@
         {
           "name": "Valo",
           "url": "https://getvalo.dev",
-          "description": "Desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux, with per-tool permissions. The workspace supports multiple projects and parallel chats in one window, with context control per tool, skill, and agent.",
+          "description": "Workspace for AI that runs Claude Code, Codex and local models side by side. Choose which tools and skills a chat sees, set approval rules for folders and credentials, and use Cross-Chat to ask an assistant in another project for a review.",
           "kind": "Desktop app",
           "source": "https://getvalo.dev/features",
-          "checked": "2026-11-22"
+          "checked": "2026-12-12"
         }
       ]
     },
