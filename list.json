@@ -379,6 +379,14 @@
           "checked": "2026-09-30"
         },
         {
+          "name": "Cosyra",
+          "url": "https://cosyra.com",
+          "description": "Mobile app for iPhone and Android that runs Claude Code, Codex, and OpenCode in a hosted virtual machine with persistent storage, or reaches agents on your own Mac, Linux machine, or VPS through a Remote Control daemon. The app adds a file viewer, per-file diff review, and photo or screenshot attachments. Remote Control is free; the hosted workspace needs a paid plan.",
+          "kind": "Mobile app",
+          "source": "https://cosyra.com/pricing",
+          "checked": "2026-12-16"
+        },
+        {
           "name": "Happy",
           "url": "https://github.com/slopus/happy",
           "description": "Mobile and web client, plus a separate macOS desktop download, for Claude Code and Codex sessions started by a wrapper on your computer. Running happy claude or happy codex launches the agent. The phone restarts that session in remote mode and does not host the agent. Sync is end-to-end encrypted, and notifications arrive for permission or errors. The computer has to stay available.",

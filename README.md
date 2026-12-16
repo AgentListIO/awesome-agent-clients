@@ -8,7 +8,7 @@
 
 > Desktop, terminal, mobile, and web clients for coding agents, organized by how you work.
 
-45 projects · Upstream documentation checked 2026-09-30. Curated by [agentlist.io](https://www.agentlist.io).
+46 projects · Upstream documentation checked 2026-09-30–2026-12-16. Curated by [agentlist.io](https://www.agentlist.io).
 
 **Bring your own agent. Find a better way to work with it.**
 
@@ -87,6 +87,7 @@ Start with your requirement. These examples highlight documented differences; th
 ## Mobile and remote access
 
 - [CloudCLI](https://github.com/siteboon/claudecodeui) - Web interface for Claude Code, Cursor CLI, and Codex, opened in a desktop or mobile browser while agents run on the host machine. The self-hosted app discovers local sessions and uses Claude Code's own settings, with tools disabled until you enable them. An experimental sandbox and a separate hosted service are described. The local server needs no account. **Web client.**
+- [Cosyra](https://cosyra.com) - Mobile app for iPhone and Android that runs Claude Code, Codex, and OpenCode in a hosted virtual machine with persistent storage, or reaches agents on your own Mac, Linux machine, or VPS through a Remote Control daemon. The app adds a file viewer, per-file diff review, and photo or screenshot attachments. Remote Control is free; the hosted workspace needs a paid plan. **Mobile app.**
 - [Happy](https://github.com/slopus/happy) - Mobile and web client, plus a separate macOS desktop download, for Claude Code and Codex sessions started by a wrapper on your computer. Running happy claude or happy codex launches the agent. The phone restarts that session in remote mode and does not host the agent. Sync is end-to-end encrypted, and notifications arrive for permission or errors. The computer has to stay available. **Mobile and web client.**
 - [Kanna](https://github.com/jakemor/kanna) - Local web UI on a Bun server that runs Claude Code, Codex, Cursor, or Grok as child processes and ships a Pi agent in-process. Chats group by project, sessions can resume, and plan mode asks you to approve a plan before execution. History is JSONL in a local directory. Other machines can connect if you bind a host. No native phone app is described. **Web client.**
 - [OpenCode Mobile](https://github.com/dzianisv/opencode-mobile) - Android client for an OpenCode server you run yourself over LAN, Tailscale, a Cloudflare Tunnel, or ngrok. It speaks OpenCode's HTTP and event stream, so model calls and files stay on that server. You can approve tool calls, and credentials sit in the Android Keystore. There is an offline demo and no iOS build. The app is not made or endorsed by the OpenCode project. **Android client.**
